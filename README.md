@@ -57,8 +57,8 @@ Logs are handled separately from metrics. The app writes plain-text log lines to
 Prerequisites: Docker Desktop with Docker Compose. Python 3.12+ only if you want to run the tests locally.
 
 ```bash
-git clone <repo-url>
-cd local-container-monitoring-system
+git clone https://github.com/antemand/Local-Container-Monitoring-System.git
+cd Local-Container-Monitoring-System
 docker compose up -d --build
 ```
 
