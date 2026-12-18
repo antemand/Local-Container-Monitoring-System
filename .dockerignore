@@ -1,0 +1,19 @@
+# Version control
+.git
+.gitignore
+.dockerignore
+
+# Python artifacts
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Not needed in the image
+tests/
+screenshots/
+README.md
+LICENSE
+docker-compose.yml
+
